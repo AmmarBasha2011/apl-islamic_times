@@ -1,0 +1,20 @@
+{
+  "name": "islamic_times",
+  "package": "islamic-times",
+  "version": "1.0.0",
+  "title": "مكتبة islamic_times للغة APL",
+  "description": "مكتبة islamic_times للغة APL. كلمات عربية للغة APL تلف حزمة islamic_times.",
+  "entry": "islamic_times_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "islamic-times"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "islamic_times"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-islamic_times"
+}
