@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة islamic_times للغة APL
 
 مكتبة islamic_times للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `islamic_times`.
